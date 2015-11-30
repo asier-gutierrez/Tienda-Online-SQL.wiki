@@ -1,0 +1,13 @@
+# Descripción del proyecto:
+
+
+Se quiere hacer una base de datos para la gestión de una tienda en línea. Las consultas que se van a llevar a cabo se distinguen en niveles de acceso debido a que cada persona cubre una función y cuyas labores son distintas.
+
+Nuestra empresa se dedica a la venta de  todo tipo de productos a través de internet en una ciudad determinada (id, nombre), esta, posee varios códigos postales (cod), cada código postal a su vez está relacionado con varias direcciones (id, dir). En nuestra base de datos se registran los usuarios a través de la web. De cada uno de ellos, tenemos guardado su dni, nombre, apellidos, email, contraseña, fecha de nacimiento y las direcciones. El usuario tiene la opción de elegir la dirección de entrega a la hora de procesar el pedido. El usuario podrá proporcionar los datos bancarios (cvv, num), los cuales pueden ser de diferentes tipos (id, denominación) e.j: tarjeta o cuenta bancaria.  Mediante estos datos harán efectivo el pago del pedido, y también se almacenarán en la base de datos para la comodidad del usuario. Los usuarios realizan el pedido (num. pedido) a la vez que la base de datos almacenará la cantidad de los productos a enviar. También deseamos conocer el estado (id, denominación) en el que se encuentra el pedido, bien esté devuelto, enviado, en trámite... De cada producto que vendemos se deberá almacenar una descripción, precio,  identificación y nombre. El producto que ofrecemos  puede disponer de diferentes modelos (id, nombre). Estos modelos se encontrarán en los  almacenes (denominación, id) que poseemos.
+
+Nuestra base de datos dispone de varios centros de operaciones (id, denominación), los cuales estarán ubicados en varias direcciones. Los centros pueden estar compuestos por un almacén y/o oficina (id, denominación). En los centros trabajan los empleados, que cumplen funciones diferentes dependiendo el puesto que cubran.
+
+En lo referente a los empleados hay que almacenar los siguientes datos: nombre, apellidos, nº de seguridad social, nº DNI, email, fecha de nacimiento y dirección. Cada uno de los empleados cubre un puesto de trabajo (id y denominación), y también nos interesará conocer quién es el jefe del empleado. 
+
+Por último tenemos un departamento encargado de tramitar las quejas y reclamaciones (id, num de queja/reclamación y denominación) que pueden presentar nuestros clientes. El departamento recibirá la queja con un número de identificación proporcionado además del número del pedido sobre el cual se realiza la queja. No obstante, el pedido puede tener una o más quejas/reclamaciones.
+***
