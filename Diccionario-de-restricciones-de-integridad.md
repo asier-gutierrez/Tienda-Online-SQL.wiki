@@ -1,0 +1,1 @@
+Esta es la página para el diccionario de restricciones de integridad.
