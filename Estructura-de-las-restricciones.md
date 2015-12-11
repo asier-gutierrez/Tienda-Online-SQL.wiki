@@ -2,7 +2,7 @@
 
 Para las restricciones de la propia tabla
 
-* [NOMBRE DE TABLA]__[NOMBRE DE COLUMNA]__[TIPO DE RESTRICCION]
+* [NOMBRE DE TABLA]@_[NOMBRE DE COLUMNA]@_[TIPO DE RESTRICCION]
 
 Para las restricciones de la tabla que referencian a otras
 
