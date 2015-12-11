@@ -4,14 +4,14 @@
 
 **Para las restricciones de la propia tabla**
 
-* `[NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[TIPO DE RESTRICCION]`
+* `[NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[TIPO DE RESTRICCIÓN]
 
 ***
 
 
 **Para las restricciones de la propia tabla compuestas.**
 
-* [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]·n\*\_[TIPO DE RESTRICCION]
+* [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]·n\*\_[TIPO DE RESTRICCIÓN]
 
 **Sea n el número de columnas a la que se referencia. Es decir, si se quiere referenciar a id de pedido y fecha en la tabla pedido: PEDIDO_ID_FECHA_PK (No)*
 
