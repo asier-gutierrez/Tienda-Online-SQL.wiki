@@ -8,7 +8,7 @@ Para las restricciones de la propia tabla compuestas.
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]·n\*\_[TIPO DE RESTRICCION]
 
-*\*Sea n el número de columnas a la que se referencia. Es decir, si se quiere referenciar a id de pedido y fecha en la tabla pedido: PEDIDO_ID_FECHA_PK (No)*
+**Sea n el número de columnas a la que se referencia. Es decir, si se quiere referenciar a id de pedido y fecha en la tabla pedido: PEDIDO_ID_FECHA_PK (No)*
 
 Para las restricciones de la tabla que referencian a otras
 
@@ -18,4 +18,4 @@ Para las restricciones de tipo CHECK se hacen de una manera distinta.
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_CK\_[TIPO DE CHECK]\*
 
-*\*Por tipo de check nos referimos por ejemplo CANTIDAD\_MAYOR\_QUE\_CERO (pero acortado)*
+**Por tipo de check nos referimos por ejemplo CANTIDAD\_MAYOR\_QUE\_CERO (pero acortado)*
