@@ -1,4 +1,6 @@
-### Este es el diccionario de la estructura que tendrán las restricciones de integridad en las tablas de la base de datos
+### Diccionario de la estructura de las restricciones
+
+**Este es el diccionario de la estructura que tendrán las restricciones de integridad en las tablas de la base de datos**
 
 **Para las restricciones de la propia tabla**
 
