@@ -9,7 +9,11 @@ CIU_ID      → Identificativo de la ciudad
 COD_PS      → Código postal
 DIR_ID      → Identificativo de la dirección
 DIR         → Dirección
+DIS_ID      → Identificativo disponibilidad
+DIS         → Disponibilidad
 DT_BN_NUM   → Numero del dato bancario
+DM          → Domicilio
+DM_EMP_ID   → Identificativo del domicilio del empleado
 EM          → Email
 EMP         → Empleado
 EMP_ID      → Identificativo del empleado
@@ -20,6 +24,13 @@ MOD         → Modelo
 OF_ID       → Identificativo de la oficina
 OF          → Oficina
 PST         → Puesto
+PED         → Pedido
+PED_ID      → Identificativo del pedido
+PRO_ID      → Identificativo del producto
+PRO         → Producto 
+QJ          → Queja
+RC_QJ_ID    → Identificativo de la queja/reclamación
+RC          → Reclamación
 T_DT_BN_ID  → Identificativo del tipo dato bancario
 T_DT_BN     → Tipo del dato bancario
 Usu         → Usuario
