@@ -4,6 +4,9 @@ Para las restricciones de la propia tabla
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[TIPO DE RESTRICCION]
 
+***
+
+
 Para las restricciones de la propia tabla compuestas.
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]·n\*\_[TIPO DE RESTRICCION]
