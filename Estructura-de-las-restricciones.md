@@ -4,7 +4,7 @@
 
 **Para las restricciones de la propia tabla**
 
-* `[NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[TIPO DE RESTRICCIÓN]
+* [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[TIPO DE RESTRICCIÓN]
 
 ***
 
@@ -19,7 +19,7 @@
 ***
 
 
-__****Para las restricciones de la tabla que referencian a otras****__
+****Para las restricciones de la tabla que referencian a otras****
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[NOMBRE DE TABLA A LA QUE REFERENCIA]\_[NOMBRE DE COLUMNA A LA QUE REFERENCIA]\_[TIPO DE RESTRICCION]
 
