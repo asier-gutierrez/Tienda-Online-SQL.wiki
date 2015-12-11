@@ -19,7 +19,7 @@
 ***
 
 
-_****Para las restricciones de la tabla que referencian a otras****_
+__****Para las restricciones de la tabla que referencian a otras****__
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[NOMBRE DE TABLA A LA QUE REFERENCIA]\_[NOMBRE DE COLUMNA A LA QUE REFERENCIA]\_[TIPO DE RESTRICCION]
 
