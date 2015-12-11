@@ -22,7 +22,7 @@ OF          → Oficina
 PST         → Puesto
 T_DT_BN_ID  → Identificativo del tipo dato bancario
 T_DT_BN     → Tipo del dato bancario
-Usu         →Usuario
+Usu         → Usuario
 
 
 
