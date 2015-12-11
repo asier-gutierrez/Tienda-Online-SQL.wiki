@@ -19,7 +19,7 @@
 ***
 
 
-**Para las restricciones de la tabla que referencian a otras**
+****Para las restricciones de la tabla que referencian a otras****
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_[NOMBRE DE TABLA A LA QUE REFERENCIA]\_[NOMBRE DE COLUMNA A LA QUE REFERENCIA]\_[TIPO DE RESTRICCION]
 
@@ -27,7 +27,7 @@
 ***
 
 
-Para las restricciones de tipo CHECK se hacen de una manera distinta.
+**Para las restricciones de tipo CHECK se hacen de una manera distinta.**
 
 * [NOMBRE DE TABLA]\_[NOMBRE DE COLUMNA]\_CK\_[TIPO DE CHECK]\*
 
