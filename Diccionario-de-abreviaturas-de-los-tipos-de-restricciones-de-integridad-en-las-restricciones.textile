@@ -1,3 +1,4 @@
+DICCIONARIO DE TIPOS DE RESTRICCIONES:
 A continuación se va a explicar las abreviaturas de las restricciones de integridad en las restricciones.
 NN→ NOT NULL
 FK→ FOREIGN KEY
