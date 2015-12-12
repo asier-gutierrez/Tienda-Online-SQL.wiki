@@ -1,0 +1,6 @@
+A continuación se va a explicar las abreviaturas de las restricciones de integridad en las restricciones.
+NN→ NOT NULL
+FK→ FOREIGN KEY
+PK→ PRIMARY KEY
+UN→UNIQUE
+CK→ CHECK
